@@ -1,0 +1,35 @@
+{
+    "name": "IT Lend & Sync",
+    "short_name": "IT Lend & Sync",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0175C2",
+    "theme_color": "#0175C2",
+    "description": "A new Flutter project.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "newpeem.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "newpeem.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "newpeem.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "newpeem.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
